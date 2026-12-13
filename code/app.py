@@ -298,10 +298,11 @@ with tab_ship:
         for col, (lab, val, hlp) in zip(st.columns(4), ship_kpis[i:i + 4]):
             col.metric(lab, val, help=hlp, border=True)
 
-    col1, col2 = st.columns(2)
-    col1.info("**Valeurs estimées** : " + ", ".join(ship["estimated_fields"] or []), icon=":material/calculate:")
-    col2.warning("**Valeurs à vérifier** : " + ", ".join(ship["unverified_fields"] or []),
-                 icon=":material/fact_check:")
+    st.caption("Caractéristiques vérifiées le 13/12/2026 : rapport d'enquête MSIU (Malte, 2025), MSC Cruises "
+               "et VesselFinder. Consommation spécifique en mode gaz et fioul pilote : valeurs du catalogue "
+               "Wärtsilä 46DF, utilisées comme hypothèses du modèle.")
+    if ship.get("unverified_fields"):
+        st.warning("**Valeurs à vérifier** : " + ", ".join(ship["unverified_fields"]))
     st.subheader("Règles applicables")
     st.caption("Navire, zones et ports de l'itinéraire")
     regs = pd.DataFrame(data["regulations"])
