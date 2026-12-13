@@ -1,0 +1,56 @@
+Grille de vitesses : 31 valeurs, 445 variables binaires
+
+Tableau des gains (ligne = objectif optimisé seul) :
+                          Coût (€)            CO2e (t)    Temps en mer (h)           Inconfort  NM rapides en PSSA
+min cost_eur             341,676.9             1,415.3               107.9             5,555.3               884.9
+min co2e_t               341,676.9             1,415.3               107.9             5,555.3               884.9
+min sea_time_h           547,581.7             2,268.2                83.8             5,916.9               884.9
+min comfort              361,940.2             1,499.3               107.7             5,462.5               843.5
+min pssa_nm              361,279.6             1,496.5               107.7             5,556.0               564.1
+référence                352,752.3             1,461.2               106.0             5,872.5               884.9
+
+Scénarios :
+  economique    OPTIMAL   coût    341,677 €  CO2e  1415.3 t  mer  107.9 h  inconfort   5555.3  PSSA  884.9 NM  (0.088 s)
+      1 ESBCN→FRMRS  vitesses [14.5, 14.0]  arrivée 07/02 06:29 UTC  avance 0.5 h
+      2 FRMRS→ITGOA  vitesses [15.5, 17.0]  arrivée 08/02 06:28 UTC  avance 0.53 h
+      3 ITGOA→ITCVV  vitesses [15.0, 15.5]  arrivée 09/02 05:27 UTC  avance 0.54 h
+      4 ITCVV→ITMSN  vitesses [17.5, 18.0, 20.0]  arrivée 10/02 10:29 UTC  avance 0.51 h
+      5 ITMSN→MTMLA  vitesses [14.0, 13.0, 13.0]  arrivée 11/02 07:28 UTC  avance 0.52 h
+      6 MTMLA→ESBCN  vitesses [18.0, 16.5, 19.5]  arrivée 13/02 06:29 UTC  avance 0.51 h
+  rapide        OPTIMAL   coût    547,582 €  CO2e  2268.2 t  mer   83.8 h  inconfort   5916.9  PSSA  884.9 NM  (0.003 s)
+      1 ESBCN→FRMRS  vitesses [22.7, 22.7]  arrivée 07/02 01:23 UTC  avance 5.61 h
+      2 FRMRS→ITGOA  vitesses [22.7, 22.7]  arrivée 08/02 02:45 UTC  avance 4.24 h
+      3 ITGOA→ITCVV  vitesses [22.7, 22.7]  arrivée 09/02 01:22 UTC  avance 4.63 h
+      4 ITCVV→ITMSN  vitesses [22.7, 22.7, 22.7]  arrivée 10/02 06:45 UTC  avance 4.23 h
+      5 ITMSN→MTMLA  vitesses [22.7, 22.7, 22.7]  arrivée 11/02 02:12 UTC  avance 5.79 h
+      6 MTMLA→ESBCN  vitesses [18.0, 18.0, 22.7]  arrivée 13/02 04:18 UTC  avance 2.69 h
+  confort       OPTIMAL   coût    345,246 €  CO2e  1430.1 t  mer  107.8 h  inconfort   5463.2  PSSA  843.5 NM  (0.106 s)
+      1 ESBCN→FRMRS  vitesses [13.0, 14.5]  arrivée 07/02 06:27 UTC  avance 0.54 h
+      2 FRMRS→ITGOA  vitesses [15.5, 17.0]  arrivée 08/02 06:28 UTC  avance 0.53 h
+      3 ITGOA→ITCVV  vitesses [15.0, 15.5]  arrivée 09/02 05:27 UTC  avance 0.54 h
+      4 ITCVV→ITMSN  vitesses [17.5, 18.0, 20.0]  arrivée 10/02 10:29 UTC  avance 0.51 h
+      5 ITMSN→MTMLA  vitesses [14.0, 13.0, 13.0]  arrivée 11/02 07:28 UTC  avance 0.52 h
+      6 MTMLA→ESBCN  vitesses [18.0, 16.0, 21.5]  arrivée 13/02 06:23 UTC  avance 0.61 h
+  environnement OPTIMAL   coût    355,908 €  CO2e  1474.3 t  mer  107.6 h  inconfort   5464.1  PSSA  564.1 NM  (0.072 s)
+      1 ESBCN→FRMRS  vitesses [20.5, 13.0]  arrivée 07/02 06:28 UTC  avance 0.52 h
+      2 FRMRS→ITGOA  vitesses [13.0, 19.5]  arrivée 08/02 06:19 UTC  avance 0.67 h
+      3 ITGOA→ITCVV  vitesses [13.0, 18.5]  arrivée 09/02 05:26 UTC  avance 0.56 h
+      4 ITCVV→ITMSN  vitesses [17.5, 18.0, 20.0]  arrivée 10/02 10:29 UTC  avance 0.51 h
+      5 ITMSN→MTMLA  vitesses [14.0, 13.0, 13.0]  arrivée 11/02 07:28 UTC  avance 0.52 h
+      6 MTMLA→ESBCN  vitesses [18.0, 16.0, 21.5]  arrivée 13/02 06:23 UTC  avance 0.61 h
+
+Front de Pareto inconfort / coût :
+  inconfort <=   5475.8 → coût    345,013 €
+  inconfort <=   5489.0 → coût    345,013 €
+  inconfort <=   5502.3 → coût    345,013 €
+  inconfort <=   5515.5 → coût    345,013 €
+  inconfort <=   5528.8 → coût    344,591 €
+  inconfort <=   5542.0 → coût    344,591 €
+  inconfort <=   5555.3 → coût    341,677 €
+
+Ordre des escales :
+  reference        ESBCN → FRMRS → ITGOA → ITCVV → ITMSN → MTMLA → ESBCN  1757.1 NM (Bonifacio 0, Messine 2)
+  routing          ESBCN → FRMRS → ITGOA → ITCVV → ITMSN → MTMLA → ESBCN  1757.1 NM (Bonifacio 0, Messine 2)
+  exhaustive_best  ESBCN → FRMRS → ITGOA → ITCVV → ITMSN → MTMLA → ESBCN  1757.1 NM (Bonifacio 0, Messine 2)
+
+Résultats écrits dans /mnt/attach/project-files/msc_world_europa/code/results

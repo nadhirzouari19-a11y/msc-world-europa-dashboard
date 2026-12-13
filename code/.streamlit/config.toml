@@ -1,0 +1,28 @@
+# Thème du tableau de bord (design « opérations maritimes », clair, contrastes WCAG AA)
+[theme]
+base = "light"
+primaryColor = "#0B4F8A"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#0B4F8A"
+borderColor = "#D9E0E8"
+showWidgetBorder = true
+baseRadius = "10px"
+font = "'Inter', sans-serif"
+headingFont = "'Inter', sans-serif"
+codeFont = "'JetBrains Mono', monospace"
+chartCategoricalColors = ["#1F6FD1", "#E0632B", "#0E9F8A", "#C98A00", "#7A4FD6", "#D6457E", "#2E8B3E", "#5B6B7F"]
+
+[theme.sidebar]
+backgroundColor = "#0B2540"
+secondaryBackgroundColor = "#12345A"
+textColor = "#F1F5F9"
+borderColor = "#2A4A6E"
+primaryColor = "#7CC4FF"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

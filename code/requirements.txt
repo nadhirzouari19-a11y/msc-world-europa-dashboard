@@ -1,0 +1,7 @@
+neo4j>=5.20,<7
+ortools>=9.10
+# tableau de bord
+pandas>=2.2
+streamlit>=1.50
+plotly>=5.20
+pydeck>=0.9
