@@ -6,6 +6,7 @@ Données : Neo4j (via extraction.get_model_data) + optimisation OR-Tools (optimi
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 from dataclasses import replace
 from datetime import date, datetime, timedelta
@@ -137,6 +138,22 @@ def backend():
 
 def driver():
     return backend()[1]
+
+
+# Vide les caches quand l'instantané change (mise à jour poussée sur GitHub sans redémarrer l'app)
+DATA_VERSION = hashlib.md5(SNAPSHOT.read_bytes()).hexdigest() if SNAPSHOT.exists() else ""
+
+
+@st.cache_resource(show_spinner=False)
+def _data_version_box():
+    return {"v": None}
+
+
+_box = _data_version_box()
+if _box["v"] != DATA_VERSION:
+    st.cache_data.clear()
+    backend.clear()
+    _box["v"] = DATA_VERSION
 
 
 @st.cache_data(ttl=600, show_spinner="Lecture du graphe Neo4j…")
